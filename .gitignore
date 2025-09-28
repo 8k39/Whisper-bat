@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# OS
+.DS_Store
+Thumbs.db
+*.tmp
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Output files
+*_文字起こし.txt
+*_transcription.txt
+
+# Logs
+*.log
+
+# Release packaging
+whisper-transcription-tool/
+create_release.bat
