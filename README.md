@@ -1,6 +1,16 @@
-# Whisper文字起こしツール - 使用説明書
+# ##  ダウンロード方法
 
-## � ダウンロード方法
+### 推奨方法: Releases から最新版をダウンロード
+1. [Releases ページ](https://github.com/8k39/Whisper-bat/releases) にアクセス
+2. 最新の `whisper-transcription-tool.zip` をダウンロード
+3. ZIPファイルを解凍して使用開始
+
+### 開発者向け: GitHubから直接クローン
+```bash
+git clone https://github.com/8k39/Whisper-bat.git
+```しツール - 使用説明書
+
+##  ダウンロード方法
 
 ### 推奨方法: Releases から最新版をダウンロード
 1. [Releases ページ](https://github.com/YOUR_USERNAME/whisper-transcription-tool/releases) にアクセス
@@ -12,7 +22,7 @@
 git clone https://github.com/YOUR_USERNAME/whisper-transcription-tool.git
 ```
 
-## �📋 概要
+##  概要
 このツールは、OpenAIのWhisperを使用して音声・動画ファイルからテキストを自動生成する高性能な文字起こしシステムです。ドラッグ&ドロップによる簡単操作で、複数ファイルの一括処理に対応しています。
 
 ##  主な機能
@@ -31,7 +41,7 @@ git clone https://github.com/YOUR_USERNAME/whisper-transcription-tool.git
 ### 動画ファイル  
 - MP4, AVI, MKV, MOV, WMV, FLV, WebM
 
-## 🚀 セットアップ手順
+##  セットアップ手順
 
 ### 1. 前提条件の確認
 - **Python 3.7以上** がインストールされていること
@@ -54,7 +64,7 @@ pip install faster-whisper
 - `whisper_transcription.py` （メインスクリプト）
 - `whisper_transcription.bat` （実行用batファイル）
 
-## 🎮 使用方法
+##  使用方法
 
 ### 方法1: ドラッグ&ドロップ（推奨）
 1. 文字起こししたい音声/動画ファイルを選択
@@ -100,7 +110,7 @@ python whisper_transcription.py "音声ファイル.mp4" --model large-v3 --beam
 - `--beam-size`: ビームサーチサイズ（1-10、デフォルト:5）
 - `--no-vad`: 音声活動検出フィルタを無効化
 
-## 📄 出力ファイル形式
+##  出力ファイル形式
 
 生成されるテキストファイルには以下の情報が含まれます：
 
@@ -128,7 +138,7 @@ python whisper_transcription.py "音声ファイル.mp4" --model large-v3 --beam
 
 #### 1. "Pythonが見つかりません" エラー
 ```
-❌ エラー: Pythonがインストールされていません。
+ エラー: Pythonがインストールされていません。
 ```
 **解決方法**: 
 - Python公式サイトからPythonをインストール
@@ -136,7 +146,7 @@ python whisper_transcription.py "音声ファイル.mp4" --model large-v3 --beam
 
 #### 2. "faster-whisperライブラリが見つかりません" エラー  
 ```
-⚠️ faster-whisperライブラリが見つかりません。
+️ faster-whisperライブラリが見つかりません。
 ```
 **解決方法**:
 - batファイルが自動インストールを試行
@@ -160,7 +170,7 @@ Out of memory error
 
 #### 5. 音声ファイルが認識されない
 ```
-❌ サポートされていないファイル形式
+ サポートされていないファイル形式
 ```
 **解決方法**:
 - 対応形式を確認（MP3, MP4, WAV等）
